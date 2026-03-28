@@ -1,0 +1,35 @@
+body {
+    background: skyblue;
+    color: white;
+    text-shadow: -5px 5px 10px black;
+    display: flex;
+    flex-direction: column;
+    align-items:center ;
+}
+
+.head {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    margin: 0 0 20px;
+}
+.head > img {
+    height: 180px;
+    border-radius: 50%;
+    border: solid 8px pink;
+}
+.img {
+    background: url("images/gift-cover.jpg");
+    background-size: cover;
+    height: 500px;
+    width: 400px;
+}
+.gif-elements {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.img:hover {
+    background: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmF0b3pweGc3bHprYnhnYndjeGk0b2o2cHRneG41Z2E3NXBvNWhjZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/11sBLVxNs7v6WA/giphy.gif");
+    background-size: contain;
+}
